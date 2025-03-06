@@ -4,7 +4,7 @@ graph LR
     click Stackoverflow "https://stackoverflow.com/" "Some description when hovered" _blank
     click myLabel2 "https://stackoverflow.com/" "Some description when hovered"
 
-classDiagram
+<!-- classDiagram
     class MyCls {
         +attr : type
         +method()
@@ -24,4 +24,4 @@ gantt
     section Task Section
     Task A :taskA, 19:00, 5min
     Task B :taskB, after taskA, 5min
-    Milestone : milestone, m1, 20:00, 0min
+    Milestone : milestone, m1, 20:00, 0min -->
