@@ -1,17 +1,27 @@
-```mermaid
-%%{init: {'theme':'forest'}}%%
-graph LR
-    A -- text --> B --> Stackoverflow -- msg --> myLabel2
-    click Stackoverflow "https://stackoverflow.com/" "Some description when hovered" _blank
-    click myLabel2 "https://stackoverflow.com/" "Some description when hovered"
+mindmap
+  root[Containerise Application]
+    id1["## Steps to Containerise Application"]:::clickable
+      id2["### Create Dockerfiles"]:::clickable
+      id3["### Build and Test Docker Images"]:::clickable
+      id4["### Update CircleCI Pipeline"]:::clickable
+    id5["## Set up initial Hako Application"]:::clickable
+      id6["### Structure of Hako Manifest Configuration"]:::clickable
+      id7["### Create Application Manifests"]:::clickable
+    id8["## Set up registry credentials for Cloudsmith"]:::clickable
+    id9["## Configure Secrets"]:::clickable
+    id10["## Configure Splunk Logging"]:::clickable
+    id11["## Configure IAM Policy"]:::clickable
+    id12["## Update Deployment Pipeline"]:::clickable
+    id13["## Test and Validate"]:::clickable
+    id14["## Add Ops Monitoring"]:::clickable
+      id15["### Setup Pingdom Checks"]:::clickable
+      id16["### Setup Heimdall Checks"]:::clickable
+    id17["## Update Biz-Ops"]:::clickable
+    id18["## Switch Traffic Over"]:::clickable
+      id19["### Fastly Configuration"]:::clickable
+      id20["### Route53 DNS Routing"]:::clickable
 
-
-```mermaid
-graph LR
-    Containerise_Application --> Publish_to_Cloudsmith
-    click Containerise_Application "#steps-to-containerise-application" "Containerise the application"
-    click Publish_to_Cloudsmith "https://github.com/Financial-Times/hako-cli/wiki/Heroku-Migration-Tasks-Web-Process#circleci-pipeline-example--circleci-configyaml" "Publish the image to Cloudsmith"
-```
+classDef clickable fill:#f9f,stroke:#333,stroke-width:2px;
 
 ## Containerise Application
 
@@ -561,4 +571,4 @@ Note : above is for a 50-50 traffic split.
 
 * Configure route53 DNS weighted routing between Heroku and AWS endpoints  
 * Fastly \-\> Route53 \-\> Either Heroku or AWS origin  
-* [Tyk](https://tech.in.ft.com/tech-topics/authentication/ft-api-gateway/api-management) \-\> Route53 \-\> Either Heroku or AWS origin
+* [Tyk](https://tech.in.ft.com/tech-topics/authentication/ft-api-gateway/api-management) \-\> Route53 \-\> Either Heroku or AWS origin -->
