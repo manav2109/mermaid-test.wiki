@@ -1,3 +1,4 @@
+```mermaid
 mindmap
   root[Containerise Application]
     id1["## Steps to Containerise Application"]:::clickable
@@ -22,6 +23,7 @@ mindmap
       id20["### Route53 DNS Routing"]:::clickable
 
 classDef clickable fill:#f9f,stroke:#333,stroke-width:2px;
+```
 
 ## Containerise Application
 
