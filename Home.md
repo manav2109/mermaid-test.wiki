@@ -1,21 +1,27 @@
 ```mermaid
 graph LR
-A -- text --> B --> Stackoverflow -- msg --> myLabel2
-click Stackoverflow "https://stackoverflow.com/" "some desc when mouse hover" _blank
-click myLabel2 "https://stackoverflow.com/" "some desc when mouse hover"
+    A -- text --> B --> Stackoverflow -- msg --> myLabel2
+    click Stackoverflow "https://stackoverflow.com/" "Some description when hovered" _blank
+    click myLabel2 "https://stackoverflow.com/" "Some description when hovered"
 
-```mermaid
 classDiagram
-    class myCls {
-        attr type
-        method()
+    class MyCls {
+        +attr : type
+        +method()
     }
-    click myCls call myFunc() "desc."
 
-    class myCls2
-    click myCls2 call myFunc('hello world') "desc."
-
-    class myClsUseLink {
-        +field1
+    class MyCls2 {
+        +someField : string
     }
-    link myClsUseLink "https://www.github.com" "This is a link"
+
+    class MyClsUseLink {
+        +field1 : int
+    }
+
+gantt
+    dateFormat HH:mm
+    axisFormat %H:%M
+    section Task Section
+    Task A :taskA, 19:00, 5min
+    Task B :taskB, after taskA, 5min
+    Milestone : milestone, m1, 20:00, 0min
