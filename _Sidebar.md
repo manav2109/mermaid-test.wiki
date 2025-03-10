@@ -12,7 +12,7 @@ Migration Pathways
      5.  [Logging](https://github.com/manav2109/mermaid-test/wiki#configure-splunk-logging)
      6.  [Identity And Access Management](https://github.com/manav2109/mermaid-test/wiki#configure-iam-policy)
      7.  [Observability](https://github.com/manav2109/mermaid-test/wiki#add-ops-monitoring)
-     8.  [Documentation](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
+     8.  [Documentation](https://github.com/manav2109/mermaid-test/wiki#update-biz-ops)
      9.  [Switch-Over](https://github.com/manav2109/mermaid-test/wiki#switch-traffic-over-progressive-switch)
 * [Migrate Worker Process](Heroku-Migration-Tasks-Worker-Process)
 * [Migrate Other Process](Heroku-Migration-Tasks-Other-Process)
