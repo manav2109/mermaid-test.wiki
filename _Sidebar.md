@@ -10,7 +10,7 @@ Migration Pathways
      3.  [Deploy Application (Continuous Deployment)](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      4.  [Secrets](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      5.  [Logging](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
-     6.  [IAM (Identity And Access Management)](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
+     6.  [Identity And Access Management](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      7.  [Observability](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      8.  [Documentation](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      9.  [Switch-Over](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
