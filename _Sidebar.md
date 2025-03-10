@@ -6,8 +6,8 @@ Prerequisites
 Migration Pathways
 * [Migrate Web Process](Heroku-Migration-Tasks-Web-Process)
      1.  [Containerize](https://github.com/manav2109/mermaid-test/wiki#dockerfile-example--dockerfile)
-     2.  [Push Image (Continuous Integration)](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
-     3.  [Deploy Application (Continuous Deployment)](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
+     2.  [Push Image](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
+     3.  [Deploy Application](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      4.  [Secrets](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      5.  [Logging](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
      6.  [Identity And Access Management](https://github.com/manav2109/mermaid-test/wiki#circleci-pipeline-example--circleci-configyaml)
