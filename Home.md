@@ -1,10 +1,3 @@
-```mermaid
-graph LR
-    Containerise_Application --> Publish_to_Cloudsmith
-    click Containerise_Application "#steps-to-containerise-application" "Containerise the application"
-    click Publish_to_Cloudsmith "https://github.com/Financial-Times/hako-cli/wiki/Heroku-Migration-Tasks-Web-Process#circleci-pipeline-example--circleci-configyaml" "Publish the image to Cloudsmith"
-```
-
 ## Containerise Application
 
 ###      **Steps to Containerise Application**
